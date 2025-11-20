@@ -62,7 +62,3 @@ You will be prompted to enter the mileage of the car, and the program will outpu
 - **dataset.csv**: The dataset used for training the model.
 - **theta_values.json**: Stores the trained parameters for future predictions.
 - **requirements.txt**: Lists the necessary libraries for the project.
-
-## Contributing
-
-Feel free to contribute to this project by submitting issues or pull requests. Your feedback and suggestions are welcome!
